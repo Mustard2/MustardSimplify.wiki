@@ -12,11 +12,9 @@ Download the latest version .py file from the [Release page](https://github.com/
 
 The install the .py file (not any .zip package) as a standard Blender add-on.
 
-## How to Use
-
 Activate the Mustard Simplify tab pressing N in viewport and selecting the Simplify tab on the right.
 
-### Simplify
+## Simplify
 
 Click on Simplify Scene to disable features of the scene and the objects that are usually not needed when just animating.
 
@@ -24,11 +22,11 @@ In the Options, the features to be simplified can be specified. For instance, if
 
 Additional options are available for Modifiers and Shape Keys.
 
-#### Modifiers
+### Modifiers
 
 In the options, the type of Modifiers to simplify can be selected. For instance, if Subdivision Surface modifiers are needed in the scene, de-select its voice;
 
-#### Shape Keys
+### Shape Keys
 
 <img align="right" src="https://i.ibb.co/vjVDybL/sc-2023910-145645-336.png" alt="drawing" width="400"/>
 
