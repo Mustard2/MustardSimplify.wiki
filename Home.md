@@ -1,6 +1,6 @@
 # Mustard Simplify
 
-<img align="left" src="https://i.ibb.co/K2NdmzW/sc-2023910-144719-782.png" alt="drawing" width="300"/>
+<img align="left" src="https://i.ibb.co/K2NdmzW/sc-2023910-144719-782.png" alt="drawing" width="280"/>
 
 A scene simplifier for Blender to increase viewport performance.
 
@@ -45,7 +45,7 @@ Firstly, there is a distinction between Driven Shape Keys (i.e., the value is dr
 
 ## Exceptions
 
-<img align="left" src="https://i.ibb.co/Jck5wmQ/sc-2023910-152022-334.png" alt="drawing" width="400"/>
+<img align="left" src="https://i.ibb.co/Jck5wmQ/sc-2023910-152022-334.png" alt="drawing" width="300"/>
 
 In some cases, we do not want to simplify every Object in the scene. With exceptions we can remove some Objects from the simplification process.
 
