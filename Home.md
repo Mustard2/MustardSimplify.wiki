@@ -67,7 +67,7 @@ Some additional tools to clean the scene are available. Note that most of them a
 
 ### Data Removal
 
-This tool removes data blocks that are used mainly to produce mesh/models (e.g., Diffeomorphic data), and might affect viewport performance. Depending on the scene, the tool can boost performance sensibly.
+This tool removes Objects data blocks that are used mainly to produce mesh/models (e.g., Diffeomorphic data), and might affect viewport performance. Depending on the scene, the tool can boost performance sensibly.
 
 ## Settings
 
