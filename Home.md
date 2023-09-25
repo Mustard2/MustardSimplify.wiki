@@ -18,7 +18,9 @@ Activate the Mustard Simplify tab pressing N in viewport and selecting the Simpl
 
 Click on Simplify Scene to disable features of the scene and the objects that are usually not needed when just animating.
 
-In the Options, the features to be simplified can be specified. For instance, if drivers are needed in the scene, uncheck Drivers.
+In the Options, we can:
+* choose to activate/deactivate Blender Simplify when the Simplify Scene is active. Some additional options are available to control this function
+* specify features to be simplified. For instance, if drivers are needed in the scene, uncheck Drivers.
 
 Additional options are available for Modifiers and Shape Keys.
 
