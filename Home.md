@@ -6,7 +6,7 @@ A scene simplifier for Blender to increase viewport performance.
 
 ## Installation
 
-**Requirement**: Blender 3.6 or above
+**Requirement**: Blender 4.0 or above
 
 Download the latest version .py file from the [Release page](https://github.com/Mustard2/MustardSimplify/releases).
 
