@@ -1,6 +1,6 @@
 # Mustard Simplify
 
-<img align="left" src="https://i.ibb.co/K2NdmzW/sc-2023910-144719-782.png" alt="drawing" width="270"/>
+<img align="left" src="https://github.com/Mustard2/MustardSimplify/assets/60780948/b74fc853-74e0-40c1-bbe4-c423cea44233" alt="drawing" width="270"/>
 
 A scene simplifier for Blender to increase viewport performance.
 
@@ -78,6 +78,9 @@ This tool removes Objects data blocks that are used mainly to produce mesh/model
 
 ## Settings
 
-Additional add-on settings can be changed in this tab.
+![Screenshot 2024-03-19 182817](https://github.com/Mustard2/MustardSimplify/assets/60780948/f94696dd-7a72-45cf-bc44-227ef4e02b92)
 
+Additional add-on settings can be changed in the add-on settings, in the Blender Preferences.
+
+* **Advanced**: this option adds additional advanced options, that are usually not interesting for the majority of users.
 * **Debug**: this option adds several debug messages in the console. Enable this only in case of issues, or if requested by the maintainer of the add-on when reporting a bug.
