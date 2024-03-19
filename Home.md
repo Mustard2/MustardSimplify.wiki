@@ -12,7 +12,7 @@ A scene simplifier for Blender to increase viewport performance.
 
 Download the latest version .zip file from the [Release page](https://github.com/Mustard2/MustardSimplify/releases).
 
-The install the .zip file (do not extract the package) as a standard Blender add-on.
+The install the .zip file (do not extract the package) as a [as a standard Blender addon](https://docs.blender.org/manual/en/latest/editors/preferences/addons.html#installing-add-ons).
 
 Activate the Mustard Simplify tab pressing N in viewport and selecting the Simplify tab on the right.
 
