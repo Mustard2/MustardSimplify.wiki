@@ -4,9 +4,11 @@
 
 A scene simplifier for Blender to increase viewport performance.
 
+**Guide for version: 0.4.0**
+
 ## Installation
 
-**Requirement**: Blender 4.0 or above
+**Requirement**: Blender 4.1 or above
 
 Download the latest version .py file from the [Release page](https://github.com/Mustard2/MustardSimplify/releases).
 
@@ -26,7 +28,7 @@ Additional options are available for Modifiers and Shape Keys.
 
 ### Modifiers
 
-In the options, the type of Modifiers to simplify can be selected. For instance, if Subdivision Surface modifiers are needed in the scene, de-select its voice;
+In the options, the type of Modifiers to simplify can be selected. For instance, if Subdivision Surface modifiers are needed in the scene, de-select its voice.
 
 ### Shape Keys
 
