@@ -10,9 +10,9 @@ A scene simplifier for Blender to increase viewport performance.
 
 **Requirement**: Blender 4.1 or above
 
-Download the latest version .py file from the [Release page](https://github.com/Mustard2/MustardSimplify/releases).
+Download the latest version .zip file from the [Release page](https://github.com/Mustard2/MustardSimplify/releases).
 
-The install the .py file (not any .zip package) as a standard Blender add-on.
+The install the .zip file (do not extract the package) as a standard Blender add-on.
 
 Activate the Mustard Simplify tab pressing N in viewport and selecting the Simplify tab on the right.
 
