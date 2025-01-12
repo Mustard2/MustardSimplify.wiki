@@ -4,7 +4,7 @@
 
 A scene simplifier for Blender to increase viewport performance.
 
-**Guide for version: 0.4.0**
+**Guide for version: 0.5.x**
 
 ## Installation
 
