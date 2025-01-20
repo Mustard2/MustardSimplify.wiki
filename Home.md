@@ -70,7 +70,7 @@ Note that all Object features in the collection will not be simplified.
 
 ## Execution Times
 
-![Immagine 2025-01-20 171007](https://github.com/user-attachments/assets/5a7edcda-ce0f-4ec9-809a-fe374cfc315d)
+![ExecutionTimes](https://github.com/user-attachments/assets/8ba1730b-1ee2-4e5d-b86f-bc81bca7ad01)
 
 *This section is shown only if at least one Modifier has been flagged to be evaluated with the Modifier settings Time estimate button.*
 
