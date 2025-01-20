@@ -1,7 +1,5 @@
 # Mustard Simplify
 
-<img align="left" src="https://github.com/Mustard2/MustardSimplify/assets/60780948/b74fc853-74e0-40c1-bbe4-c423cea44233" alt="drawing" width="270"/>
-
 A scene simplifier for Blender to increase viewport performance.
 
 **Guide for version: 2025.1**
@@ -10,11 +8,11 @@ A scene simplifier for Blender to increase viewport performance.
 
 **Requirement**: Blender 4.3 or above
 
-Download the latest version .zip file from the [Release page](https://github.com/Mustard2/MustardSimplify/releases).
+- Download the latest version .zip file from the [Release page](https://github.com/Mustard2/MustardSimplify/releases).
 
-The install the .zip file (do not extract the package) as a [as a standard Blender addon](https://docs.blender.org/manual/en/latest/editors/preferences/addons.html#installing-add-ons).
+- The install the .zip file (do not extract the package) as a [as a standard Blender addon](https://docs.blender.org/manual/en/latest/editors/preferences/addons.html#installing-add-ons). Alternatively, the add-on can be installed [as a standard Blender Extension](https://docs.blender.org/manual/en/latest/editors/preferences/extensions.html#bpy-ops-extensions-package-install-files).
 
-Activate the Mustard Simplify tab pressing N in viewport and selecting the Simplify tab on the right.
+- Activate the Mustard Simplify tab pressing N in viewport and selecting the Simplify tab on the right.
 
 ## Simplify
 
@@ -28,11 +26,16 @@ Additional options are available for Modifiers and Shape Keys.
 
 ### Modifiers
 
+![Modifiers](https://github.com/user-attachments/assets/d9ae6347-5b68-403b-bc49-249a87f282a4)
+
 In the options, the type of Modifiers to simplify can be selected. For instance, if Subdivision Surface modifiers are needed in the scene, de-select its voice.
+
+A clock button on the right of each modifier enables the Execution Time feature, which estimate the time needed to evaluate all the modifiers of that specific type in the scene.
+If the button is red, it means that the modifier is affecting the scene with an estimate of more than 100 ms per frame. In general, it means that this modifiers are slowing down the Viewport evaluation considerably, and should be considered as Simplify targets.
 
 ### Shape Keys
 
-<img align="right" src="https://i.ibb.co/vjVDybL/sc-2023910-145645-336.png" alt="drawing" width="400"/>
+![Shape keys](https://github.com/user-attachments/assets/f3edae98-2a1e-4242-a5fd-8fec39e39998)
 
 Several options are available for Shape Keys.
 
@@ -47,7 +50,7 @@ Firstly, there is a distinction between Driven Shape Keys (i.e., the value is dr
 
 ## Exceptions
 
-<img align="left" src="https://i.ibb.co/Jck5wmQ/sc-2023910-152022-334.png" alt="drawing" width="300"/>
+![Immagine 2025-01-20 173455](https://github.com/user-attachments/assets/26cdff86-9ff4-4e56-9a4c-0b8ef4c6ccc7)
 
 In some cases, we do not want to simplify every Object in the scene. With exceptions we can remove some Objects from the simplification process.
 
@@ -64,6 +67,20 @@ In case we need to exclude an entire collection to the simplification process, a
 Note that all Object features in the collection will not be simplified.
 
 **Note**: The Collection exception has precedence on single Object exceptions. This means that Objects in the collection are not simplified in any of its features, regardless of the settings in the Objects exception tab. In fact, if an object contained in the exception collection is added to the object exceptions, its settings will be disabled and a red icon will appear in the Object list. This should help debug any issue that might appear if we add Objects and a collection at the same time.
+
+## Execution Times
+
+![Immagine 2025-01-20 171007](https://github.com/user-attachments/assets/5a7edcda-ce0f-4ec9-809a-fe374cfc315d)
+
+*This section is shown only if at least one Modifier has been flagged to be evaluated with the Modifier settings Time estimate button.*
+
+In this section, an estimate of the time needed to evaluate the enabled modifiers (see Modifier settings Time estimate button) is provided.
+
+With the Enable Animations Update, the execution time is updated while the animation plays. The frequency of this evaluation can be set with the Update Frame-rate slider.
+
+On the right of the Enable Animations Update, there is a button that can be used to update the execution times manually. This can be useful if the animation is not playing.
+
+**Note**: use Enable Animations Update only when the execution time is needed, and disable it otherwise. In fact, especially with scenes with many objects and modifiers, it can impact the Viewport playback performance substantially. However, the number of modifiers set in the Modifiers settings does not affect the amount of performance overhead of the Enable Animations Update.
 
 ## Advanced
 
