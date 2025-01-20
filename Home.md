@@ -101,5 +101,7 @@ This tool removes Objects data blocks that are used mainly to produce mesh/model
 
 Additional add-on settings can be changed in the add-on settings, in the Blender Preferences.
 
+They can be found either in the Add-on section, or in the Extensions section clicking on the upper right button near the Mustard Simplify addon name and selecting Details.
+
 * **Advanced**: this option adds additional advanced options, that are usually not interesting for the majority of users.
 * **Debug**: this option adds several debug messages in the console. Enable this only in case of issues, or if requested by the maintainer of the add-on when reporting a bug.
