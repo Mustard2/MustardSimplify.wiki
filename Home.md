@@ -97,7 +97,7 @@ This tool removes Objects data blocks that are used mainly to produce mesh/model
 
 ## Settings
 
-![Screenshot 2024-03-19 182817](https://github.com/Mustard2/MustardSimplify/assets/60780948/f94696dd-7a72-45cf-bc44-227ef4e02b92)
+![Immagine 2025-01-20 204545](https://github.com/user-attachments/assets/07df9d98-576a-42da-aaf6-8f3518b46758)
 
 Additional add-on settings can be changed in the add-on settings, in the Blender Preferences.
 
