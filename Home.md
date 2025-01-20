@@ -1,3 +1,6 @@
+<img align="left" src="https://github.com/user-attachments/assets/5aa43ab0-8c11-4d69-ad1e-b0d230fb7c0f" alt="drawing" width="80"/>
+
+
 # Mustard Simplify
 
 A scene simplifier for Blender to increase viewport performance.
