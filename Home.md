@@ -31,6 +31,8 @@ Install the add-on as a Blender extension, either from the [website](https://ext
 
 Click on Simplify Scene to disable features of the scene and the objects that are usually not needed when just animating.
 
+An additional option, relevant only for Eevee, to simplify the Normal nodes for better Material Preview/Rendered Viewport modes performance. **Remember to turn this off before rendering!**
+
 In the Options, we can:
 * choose to activate/deactivate Blender Simplify when the Simplify Scene is active. Some additional options are available to control this function
 * specify features to be simplified. For instance, if drivers are needed in the scene, uncheck Drivers.
