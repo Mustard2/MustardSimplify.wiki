@@ -1,4 +1,4 @@
-<img align="left" src="https://github.com/user-attachments/assets/5aa43ab0-8c11-4d69-ad1e-b0d230fb7c0f" alt="drawing" width="80"/>
+<img align="left" src="https://github.com/user-attachments/assets/294b511a-9770-42dc-8b2b-beaba2fefc42" alt="drawing" width="80"/>
 
 
 # Mustard Simplify
