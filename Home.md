@@ -43,7 +43,7 @@ Additional options are available for Modifiers and Shape Keys.
 
 ![Modifiers](https://github.com/user-attachments/assets/d9ae6347-5b68-403b-bc49-249a87f282a4)
 
-In the options, the type of Modifiers to simplify can be selected. For instance, if Subdivision Surface modifiers are needed in the scene, de-select its voice.
+In the options, the type of Modifiers to simplify can be selected. For instance, if Subdivision Surface modifiers are needed in the scene, de-select it.
 
 A clock button on the right of each modifier enables the Execution Time feature, which estimate the time needed to evaluate all the modifiers of that specific type in the scene.
 If the button is red, it means that the modifier is affecting the scene with an estimate of more than 100 ms per frame. In general, it means that this modifiers are slowing down the Viewport evaluation considerably, and should be considered as Simplify targets.
