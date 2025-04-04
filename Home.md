@@ -5,7 +5,7 @@
 
 A scene simplifier for Blender to increase viewport performance.
 
-**Guide for version: 2025.1.x**
+**Guide for version: 2025.2.x**
 
 **Requirement**: Blender 4.3 or above
 
