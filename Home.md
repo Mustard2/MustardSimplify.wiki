@@ -108,7 +108,7 @@ Some additional tools to clean the scene are available. Note that most of them a
 
 ### Data Removal
 
-This tool removes Objects data blocks selected by the user. Depending on the scene, the tool can greatly boost performance. Note that the operation is highly destructive, in general do not delete data blocks if you are unsure.
+This tool removes Objects data blocks selected by the user (technically, only API Defined keys on any object and their data). Depending on the scene, the tool can greatly boost performance. Note that the operation is highly destructive, in general do not delete data blocks if you are unsure.
 
 ![Screen Recording 2025-04-05 at 00 15 05](https://github.com/user-attachments/assets/f5e763d3-587a-4da9-924a-92b2f36368d2)
 
