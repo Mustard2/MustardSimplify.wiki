@@ -106,6 +106,21 @@ In this section some additional settings can be found:
 
 Some additional tools to clean the scene are available. Note that most of them act destructely on the Objects, i.e., removing data that can not be retrieved (although Undo is available). Thus make a backup before using these tools!
 
+### Armature Proxy Generator
+
+This tool creates a proxy of a mesh with Armature, as explained by [Pierrick Picaut](https://www.youtube.com/watch?v=0m0tRBUeL5w). It generates a mesh for each bone and avoid using Vertex Groups and Armature modifiers, greatly improving the Viewport performance.
+
+The benefit of this tool are huge performance improvements in Viewport, decreasing the quality of the mesh. Thus it is great for the blocking and animating stage. Since the tool does not modify the source mesh, it is possible to safely go back the original mesh whenever needed.
+
+**Note**: Disable the original mesh using the Collection checkbox button, not disabling individual Objects, otherwise Blender will still evaluate them in Viewport.
+
+<img width="1728" height="1057" alt="proxy" src="https://github.com/user-attachments/assets/37a9cc94-de90-46c2-b1ba-a82bb461ebb4" />
+
+By default a new armature is created, thus once you finish animating the Action should be linked to the original Armature (the bone names are exactly the same, so no retargeting is needed). This improves the performance as drivers and other data are removed from the Armature Object. However, there is also the possibility to create the new meshes and link them directly to the original Armature instead of creating a new one.
+
+There are several options to transfer data from the source mesh to the individual bone meshes. UV Layers is on by default to get the correct materials on the meshes, but it can be deleted if only solid mode is needed.
+
+
 ### Data Removal
 
 This tool removes Objects data blocks selected by the user (technically, only API Defined keys on any object and their data). Depending on the scene and the data blocks removed, the tool can greatly boost performance. **This operation is highly destructive, in general do not delete data blocks if you are unsure.**
