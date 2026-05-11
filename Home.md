@@ -41,12 +41,9 @@ Additional options are available for Modifiers and Shape Keys.
 
 ### Modifiers
 
-![Modifiers](https://github.com/user-attachments/assets/d9ae6347-5b68-403b-bc49-249a87f282a4)
+<img width="821" height="469" alt="Screenshot 2026-05-11 at 22 26 06" src="https://github.com/user-attachments/assets/890a21ca-3d4b-48f0-b2ea-e50629f6ef8d" />
 
 In the options, the type of Modifiers to simplify can be selected. For instance, if Subdivision Surface modifiers are needed in the scene, de-select it.
-
-A clock button on the right of each modifier enables the Execution Time feature, which estimate the time needed to evaluate all the modifiers of that specific type in the scene.
-If the button is red, it means that the modifier is affecting the scene with an estimate of more than 100 ms per frame. In general, it means that this modifiers are slowing down the Viewport evaluation considerably, and should be considered as Simplify targets.
 
 ### Shape Keys
 
@@ -85,15 +82,13 @@ Note that all Object features in the collection will not be simplified.
 
 ## Execution Times
 
-![ExecutionTimes](https://github.com/user-attachments/assets/8ba1730b-1ee2-4e5d-b86f-bc81bca7ad01)
+<img width="276" height="189" alt="Screenshot 2026-05-11 at 22 27 45" src="https://github.com/user-attachments/assets/db5567d0-b1dd-47cf-a0fc-9e8217e83866" />
 
-*This section is shown only if at least one Modifier has been flagged to be evaluated with the Modifier settings Time estimate button.*
-
-In this section, an estimate of the time needed to evaluate the enabled modifiers (see Modifier settings Time estimate button) is provided.
+In this section, an estimate of the time needed to evaluate the enabled modifiers is provided.
 
 With the Enable Animations Update, the execution time is updated while the animation plays. The frequency of this evaluation can be set with the Update Frame-rate slider.
 
-On the right of the Enable Animations Update, there is a button that can be used to update the execution times manually. This can be useful if the animation is not playing.
+On the right of the Name/Time buttons, there is a button that can be used to update the execution times manually. This can be useful if the animation is not playing.
 
 **Note**: use Enable Animations Update only when the execution time is needed, and disable it otherwise. In fact, especially with scenes with many objects and modifiers, it can impact the Viewport playback performance substantially. However, the number of modifiers set in the Modifiers settings does not affect the amount of performance overhead of the Enable Animations Update.
 
