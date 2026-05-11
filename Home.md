@@ -62,7 +62,7 @@ Firstly, there is a distinction between Driven Shape Keys (i.e., the value is dr
 
 ## Exceptions
 
-![Immagine 2025-01-20 173455](https://github.com/user-attachments/assets/26cdff86-9ff4-4e56-9a4c-0b8ef4c6ccc7)
+![](https://github.com/user-attachments/assets/26cdff86-9ff4-4e56-9a4c-0b8ef4c6ccc7)
 
 In some cases, we do not want to simplify every Object in the scene. With exceptions we can remove some Objects from the simplification process.
 
@@ -82,7 +82,7 @@ Note that all Object features in the collection will not be simplified.
 
 ## Execution Times
 
-<img width="276" height="189" alt="Screenshot 2026-05-11 at 22 27 45" src="https://github.com/user-attachments/assets/db5567d0-b1dd-47cf-a0fc-9e8217e83866" />
+<img width="276" height="189" src="https://github.com/user-attachments/assets/db5567d0-b1dd-47cf-a0fc-9e8217e83866" />
 
 In this section, an estimate of the time needed to evaluate the enabled modifiers is provided.
 
@@ -109,7 +109,7 @@ The benefit of this tool are huge performance improvements in Viewport, decreasi
 
 **Note**: Disable the original mesh using the Collection checkbox button, not disabling individual Objects, otherwise Blender will still evaluate them in Viewport.
 
-<img width="1728" height="1057" alt="proxy" src="https://github.com/user-attachments/assets/37a9cc94-de90-46c2-b1ba-a82bb461ebb4" />
+![](https://github.com/user-attachments/assets/37a9cc94-de90-46c2-b1ba-a82bb461ebb4)
 
 By default a new armature is created, thus once you finish animating the Action should be linked to the original Armature (the bone names are exactly the same, so no retargeting is needed). This improves the performance as drivers and other data are removed from the Armature Object. However, there is also the possibility to create the new meshes and link them directly to the original Armature instead of creating a new one.
 
@@ -120,13 +120,13 @@ There are several options to transfer data from the source mesh to the individua
 
 This tool removes Objects data blocks selected by the user (technically, only API Defined keys on any object and their data). Depending on the scene and the data blocks removed, the tool can greatly boost performance. **This operation is highly destructive, in general do not delete data blocks if you are unsure.**
 
-![Screen Recording 2025-04-05 at 00 15 05](https://github.com/user-attachments/assets/f5e763d3-587a-4da9-924a-92b2f36368d2)
+![](https://github.com/user-attachments/assets/f5e763d3-587a-4da9-924a-92b2f36368d2)
 
 Note: unfortunately it is not possible to know the size of the data block before deletion. It might need a bit of trial and error to see if the deletion of some data blocks is useful for the specific scene. A procedure might be to delete all possible data blocks and see if the FPS increases (an Undo can always be used to revert, but consider a backup): if there is no boost in performance, no data block is impacting on the scene.
 
 ## Settings
 
-![Immagine 2025-01-20 204545](https://github.com/user-attachments/assets/07df9d98-576a-42da-aaf6-8f3518b46758)
+![](https://github.com/user-attachments/assets/07df9d98-576a-42da-aaf6-8f3518b46758)
 
 Additional add-on settings can be changed in the add-on settings, in the Blender Preferences.
 
