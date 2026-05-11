@@ -80,7 +80,7 @@ In case we need to exclude an entire collection to the simplification process, a
 
 Note that all Object features in the collection will not be simplified.
 
-> **Note: The Collection exception has precedence on single Object exceptions. This means that Objects in the collection are not simplified in any of its features, regardless of the settings in the Objects exception tab. In fact, if an object contained in the exception collection is added to the object exceptions, its settings will be disabled and a red icon will appear in the Object list. This should help debug any issue that might appear if we add Objects and a collection at the same time.
+> **Note**: The Collection exception has precedence on single Object exceptions. This means that Objects in the collection are not simplified in any of its features, regardless of the settings in the Objects exception tab. In fact, if an object contained in the exception collection is added to the object exceptions, its settings will be disabled and a red icon will appear in the Object list. This should help debug any issue that might appear if we add Objects and a collection at the same time.
 
 ## Execution Times
 
@@ -92,7 +92,7 @@ With the Enable Animations Update, the execution time is updated while the anima
 
 On the right of the Name/Time buttons, there is a button that can be used to update the execution times manually. This can be useful if the animation is not playing.
 
-> **Note: Use Enable Animations Update only when the execution time is needed, and disable it otherwise. In fact, especially with scenes with many objects and modifiers, it can impact the Viewport playback performance substantially. However, the number of modifiers set in the Modifiers settings does not affect the amount of performance overhead of the Enable Animations Update.
+> **Note**: Use Enable Animations Update only when the execution time is needed, and disable it otherwise. In fact, especially with scenes with many objects and modifiers, it can impact the Viewport playback performance substantially. However, the number of modifiers set in the Modifiers settings does not affect the amount of performance overhead of the Enable Animations Update.
 
 ## Others
 
@@ -109,7 +109,7 @@ This tool creates a proxy of a mesh with Armature, as explained by [Pierrick Pic
 
 The benefit of this tool are huge performance improvements in Viewport, decreasing the quality of the mesh. Thus it is great for the blocking and animating stage. Since the tool does not modify the source mesh, it is possible to safely go back the original mesh whenever needed.
 
-> **Note: Disable the original mesh using the Collection checkbox button, not disabling individual Objects, otherwise Blender will still evaluate them in Viewport.
+> **Note**: Disable the original mesh using the Collection checkbox button, not disabling individual Objects, otherwise Blender will still evaluate them in Viewport.
 
 ![](https://github.com/user-attachments/assets/37a9cc94-de90-46c2-b1ba-a82bb461ebb4)
 
@@ -124,7 +124,7 @@ This tool removes Objects data blocks selected by the user (technically, only AP
 
 ![](https://github.com/user-attachments/assets/f5e763d3-587a-4da9-924a-92b2f36368d2)
 
-> **Note: Unfortunately it is not possible to know the size of the data block before deletion. It might need a bit of trial and error to see if the deletion of some data blocks is useful for the specific scene. A procedure might be to delete all possible data blocks and see if the FPS increases (an Undo can always be used to revert, but consider a backup): if there is no boost in performance, no data block is impacting on the scene.
+> **Note**: Unfortunately it is not possible to know the size of the data block before deletion. It might need a bit of trial and error to see if the deletion of some data blocks is useful for the specific scene. A procedure might be to delete all possible data blocks and see if the FPS increases (an Undo can always be used to revert, but consider a backup): if there is no boost in performance, no data block is impacting on the scene.
 
 ## Settings
 
