@@ -97,7 +97,7 @@ On the right of the Enable Animations Update, there is a button that can be used
 
 **Note**: use Enable Animations Update only when the execution time is needed, and disable it otherwise. In fact, especially with scenes with many objects and modifiers, it can impact the Viewport playback performance substantially. However, the number of modifiers set in the Modifiers settings does not affect the amount of performance overhead of the Enable Animations Update.
 
-## Advanced
+## Others
 
 In this section some additional settings can be found:
 * **Textures Size Limit**: set a limit to the texture size that Blender can render. This is exactly the same setting that can be found in Blender settings. Note that this is activated as soon as a value is chosen, and not when Simplify Scene is activated.
