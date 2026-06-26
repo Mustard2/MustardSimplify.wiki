@@ -33,8 +33,3 @@ Use the sidebar on the right to navigate, or jump to a section below.
 ### Configuration
 * **[Settings](Settings)** — add-on preferences (Advanced and Debug options).
 
-## Links
-
-* 🌐 [Blender Extensions page](https://extensions.blender.org/add-ons/mustardsimplify/)
-* 📦 [Releases](https://github.com/Mustard2/MustardSimplify/releases)
-* 🐙 [Source code](https://github.com/Mustard2/MustardSimplify)
