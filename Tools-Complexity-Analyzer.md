@@ -1,10 +1,5 @@
 The **Scene Complexity Analyzer** colors the meshes in your scene as a heatmap, so you can see at a glance which objects are the heaviest. It is a quick way to find the best candidates for simplification, exceptions, or cleanup before you start animating.
 
-The panel is found in the **Simplify** tab and is collapsed by default.
-
-> [!IMPORTANT]
-> The Analyzer is based on the original *Complexity View* add-on by [AUREUS_WOLF](https://open3dlab.com/project/f96d3adf-750e-4115-8dc3-f96f32bf0261/), adapted for Mustard Simplify.
-
 ## Requirements
 
 The heatmap is drawn using the viewport **Object** color, so it only works in **Workbench (Solid)** shading.
