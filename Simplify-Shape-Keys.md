@@ -1,5 +1,3 @@
-# Shape Keys
-
 ![Shape keys](https://github.com/user-attachments/assets/f3edae98-2a1e-4242-a5fd-8fec39e39998)
 
 Several options are available for Shape Keys.
