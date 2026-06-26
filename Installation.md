@@ -1,5 +1,3 @@
-# Installation
-
 There are two supported ways to install the add-on.
 
 > [!IMPORTANT]
