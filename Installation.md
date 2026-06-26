@@ -14,8 +14,8 @@ Install the add-on as a Blender extension, either from the [website](https://ext
 
 1. Download the latest version `.zip` file from the [Release page](https://github.com/Mustard2/MustardSimplify/releases).
 
-   > [!WARNING]
-   > Do **not** download the code from the repository! Only use the `.zip` files on the Release page.
+> [!WARNING]
+> Do **not** download the code from the repository! Only use the `.zip` files on the Release page.
 
 2. Install the `.zip` file (do not extract the package) [as a standard Blender add-on](https://docs.blender.org/manual/en/latest/editors/preferences/addons.html#installing-add-ons). Alternatively, the add-on can be installed manually [as a standard Blender Extension](https://docs.blender.org/manual/en/latest/editors/preferences/extensions.html#bpy-ops-extensions-package-install-files).
 
