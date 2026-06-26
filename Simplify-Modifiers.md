@@ -1,5 +1,3 @@
-# Modifiers
-
 <img width="821" height="469" alt="Modifiers options" src="https://github.com/user-attachments/assets/890a21ca-3d4b-48f0-b2ea-e50629f6ef8d" />
 
 In the options, the type of Modifiers to simplify can be selected.
