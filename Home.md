@@ -22,6 +22,7 @@ Use the sidebar on the right to navigate, or jump to a section below.
   * **[Modifiers](Simplify-Modifiers)** — choose which modifier types to simplify.
   * **[Shape Keys](Simplify-Shape-Keys)** — fine-grained control over driven and non-driven shape keys.
 * **[Exceptions](Exceptions)** — exclude specific objects or collections from simplification.
+* **[Complexity Analyzer](Complexity-Analyzer)** — color the scene as a heatmap to spot the heaviest meshes.
 * **[Execution Times](Execution-Times)** — measure how long your modifiers take to evaluate.
 * **[Others](Others)** — additional settings such as the texture size limit.
 

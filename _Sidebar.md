@@ -8,6 +8,7 @@
   * [Modifiers](Simplify-Modifiers)
   * [Shape Keys](Simplify-Shape-Keys)
 * [Exceptions](Exceptions)
+* [Complexity Analyzer](Complexity-Analyzer)
 * [Execution Times](Execution-Times)
 * [Others](Others)
 
