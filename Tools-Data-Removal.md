@@ -1,5 +1,3 @@
-# Data Removal
-
 This tool removes object data blocks selected by the user (technically, only API-defined keys on any object and their data). Depending on the scene and the data blocks removed, the tool can greatly boost performance.
 
 > [!CAUTION]
