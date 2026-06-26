@@ -5,7 +5,7 @@
 In some cases, you do not want to simplify every object in the scene. With **Exceptions** you can remove some objects from the simplification process.
 
 > [!TIP]
-> **Add objects to the Exceptions** by selecting them and clicking the **+** button.
+> **Add objects to the Exceptions** by selecting them in Viewport and clicking the **+** button.
 
 There are two kinds of Exceptions: **Objects** and **Collection**. You can set both at the same time, and the resulting exceptions will be the combined effect of the two — using Objects does not prevent the addition of the exception collection.
 
