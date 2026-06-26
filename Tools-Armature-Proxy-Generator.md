@@ -1,5 +1,3 @@
-# Armature Proxy Generator
-
 This tool creates a proxy of a mesh with an Armature, as explained by [Pierrick Picaut](https://www.youtube.com/watch?v=0m0tRBUeL5w). It generates a mesh for each bone and avoids using Vertex Groups and Armature modifiers, greatly improving viewport performance.
 
 The benefit of this tool is huge performance improvements in the viewport, at the cost of mesh quality. This makes it great for the blocking and animating stage. Since the tool does not modify the source mesh, you can safely go back to the original mesh whenever needed.
