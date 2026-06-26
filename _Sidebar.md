@@ -13,7 +13,7 @@
 
 ## Tools
 * [Overview](Tools)
-  * [Complexity Analyzer](Tools-Complexity-Analyzer)
+  * [Scene Complexity Analyzer](Tools-Complexity-Analyzer)
   * [Armature Proxy Generator](Tools-Armature-Proxy-Generator)
   * [Data Removal](Tools-Data-Removal)
 
