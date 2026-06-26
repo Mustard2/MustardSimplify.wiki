@@ -1,4 +1,4 @@
-![Add-on settings](https://github.com/user-attachments/assets/07df9d98-576a-42da-aaf6-8f3518b46758)
+<img src="https://github.com/user-attachments/assets/47985cad-c8d3-45ea-9e92-a8ddcd4b4b87" />
 
 Additional add-on settings can be changed in the add-on preferences, in the Blender Preferences.
 
