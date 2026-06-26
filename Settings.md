@@ -1,5 +1,3 @@
-# Settings
-
 ![Add-on settings](https://github.com/user-attachments/assets/07df9d98-576a-42da-aaf6-8f3518b46758)
 
 Additional add-on settings can be changed in the add-on preferences, in the Blender Preferences.
