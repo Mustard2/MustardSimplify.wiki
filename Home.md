@@ -2,11 +2,11 @@
 
 A scene simplifier for Blender to increase viewport performance.
 
+Mustard Simplify temporarily disables scene and object features that are usually not needed while animating, giving you a faster, smoother viewport. When you are done, everything can be restored with a single click.
+
 > [!NOTE]
 > **Guide for version:** 2026.1.x
 > **Requirement:** Blender 4.3 or above
-
-Mustard Simplify temporarily disables scene and object features that are usually not needed while animating, giving you a faster, smoother viewport. When you are done, everything can be restored with a single click.
 
 ## Documentation
 
