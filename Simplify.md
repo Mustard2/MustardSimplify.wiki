@@ -1,5 +1,3 @@
-# Simplify
-
 Click on **Simplify Scene** to disable features of the scene and the objects that are usually not needed when just animating.
 
 An additional option, relevant only for Eevee, simplifies the Normal nodes for better **Material Preview** / **Rendered** viewport performance.
