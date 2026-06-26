@@ -10,7 +10,7 @@ In the Options, you can:
 * Specify features to be simplified. For instance, if drivers are needed in the scene, uncheck **Drivers**.
 
 > [!WARNING]
-> Linked Objects in the scene can be simplified only if the are [Overridden](https://docs.blender.org/manual/en/latest/files/linked_libraries/library_overrides.html).
+> Linked Objects in the scene can be simplified only if the are [Overridden](https://docs.blender.org/manual/en/latest/files/linked_libraries/library_overrides.html). This is a Blender limitation, if the Objects are not overridden they are read-only.
 
 Additional options are available for Modifiers and Shape Keys:
 
