@@ -1,6 +1,6 @@
 The **Scene Complexity Analyzer** colors the meshes in your scene as a heatmap, so you can see at a glance which objects are the heaviest. It is a quick way to find the best candidates for simplification, exceptions, or cleanup before you start animating.
 
-<img width="1601" height="927" alt="Screenshot 2026-06-27 at 01 16 40" src="https://github.com/user-attachments/assets/86741b15-7fdc-4222-b26e-62ca36680a3b" />
+<img src="https://github.com/user-attachments/assets/86741b15-7fdc-4222-b26e-62ca36680a3b" />
 
 
 ## Requirements
