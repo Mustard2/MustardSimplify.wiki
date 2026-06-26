@@ -1,8 +1,3 @@
-# Scene Complexity Analyzer
-
-> [!NOTE]
-> The Scene Complexity Analyzer was introduced in version **2026.2.0**.
-
 The **Scene Complexity Analyzer** colors the meshes in your scene as a heatmap, so you can see at a glance which objects are the heaviest. It is a quick way to find the best candidates for simplification, exceptions, or cleanup before you start animating.
 
 The panel is found in the **Simplify** tab and is collapsed by default.
