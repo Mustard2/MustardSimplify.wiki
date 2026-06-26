@@ -2,15 +2,15 @@ Click on **Simplify Scene** to disable features of the scene and the objects tha
 
 An additional option, relevant only for Eevee, simplifies the Normal nodes for better **Material Preview** / **Rendered** viewport performance.
 
-> [!WARNING]
-> Remember to turn the Normal nodes simplification **off** before rendering!
-
 ## Options
 
 In the Options, you can:
 
 * Choose to activate/deactivate **Blender Simplify** when Simplify Scene is active. Some additional options are available to control this function.
 * Specify features to be simplified. For instance, if drivers are needed in the scene, uncheck **Drivers**.
+
+> [!WARNING]
+> Linked Objects in the scene can be simplified only if the are [Overridden](https://docs.blender.org/manual/en/latest/files/linked_libraries/library_overrides.html).
 
 Additional options are available for Modifiers and Shape Keys:
 
