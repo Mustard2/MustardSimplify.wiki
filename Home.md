@@ -25,7 +25,7 @@ Use the sidebar on the right to navigate, or jump to a section below.
 
 ### Tools
 * **[Tools Overview](Tools)** — extra scene-cleaning utilities.
-  * **[Complexity Analyzer](Tools-Complexity-Analyzer)** — color the scene as a heatmap to spot the heaviest meshes.
+  * **[Scene Complexity Analyzer](Tools-Complexity-Analyzer)** — color the scene as a heatmap to spot the heaviest meshes.
   * **[Armature Proxy Generator](Tools-Armature-Proxy-Generator)** — generate a high-performance proxy for animation.
   * **[Data Removal](Tools-Data-Removal)** — remove unused data blocks to boost performance.
 
