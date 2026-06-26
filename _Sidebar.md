@@ -8,12 +8,12 @@
   * [Modifiers](Simplify-Modifiers)
   * [Shape Keys](Simplify-Shape-Keys)
 * [Exceptions](Exceptions)
-* [Complexity Analyzer](Complexity-Analyzer)
 * [Execution Times](Execution-Times)
 * [Others](Others)
 
 ## Tools
 * [Overview](Tools)
+  * [Complexity Analyzer](Tools-Complexity-Analyzer)
   * [Armature Proxy Generator](Tools-Armature-Proxy-Generator)
   * [Data Removal](Tools-Data-Removal)
 
