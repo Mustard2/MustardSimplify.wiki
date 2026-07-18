@@ -5,6 +5,7 @@
 
 ## Usage
 * [Simplify](Simplify)
+  * [Cycles Culling](Simplify-Cycles-Culling)
   * [Modifiers](Simplify-Modifiers)
   * [Shape Keys](Simplify-Shape-Keys)
 * [Exceptions](Exceptions)
