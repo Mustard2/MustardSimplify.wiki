@@ -14,22 +14,23 @@ Mustard Simplify temporarily disables scene and object features that are usually
 Use the sidebar on the right to navigate, or jump to a section below.
 
 ### Getting Started
-* **[Installation](Installation)** — install as a Blender Extension (recommended) or legacy add-on.
+* **[Installation](Installation)**: install as a Blender Extension (recommended) or legacy add-on.
 
 ### Usage
-* **[Simplify](Simplify)** — the core feature: disable heavy features of your scene.
-  * **[Modifiers](Simplify-Modifiers)** — choose which modifier types to simplify.
-  * **[Shape Keys](Simplify-Shape-Keys)** — fine-grained control over driven and non-driven shape keys.
-* **[Exceptions](Exceptions)** — exclude specific objects or collections from simplification.
-* **[Execution Times](Execution-Times)** — measure how long your modifiers take to evaluate.
+* **[Simplify](Simplify)**: the core feature, disable heavy features of your scene.
+  * **[Cycles Culling](Simplify-Cycles-Culling)**: disable/enable culling settings on Objects.
+  * **[Modifiers](Simplify-Modifiers)**: choose which modifier types to simplify.
+  * **[Shape Keys](Simplify-Shape-Keys)**: fine-grained control over driven and non-driven shape keys.
+* **[Exceptions](Exceptions)**: exclude specific objects or collections from simplification.
+* **[Execution Times](Execution-Times)**: measure how long your modifiers take to evaluate.
 * **[Others](Others)** — additional settings such as the texture size limit.
 
 ### Tools
-* **[Tools Overview](Tools)** — extra scene-cleaning utilities.
-  * **[Scene Complexity Analyzer](Tools-Complexity-Analyzer)** — color the scene as a heatmap to spot the heaviest meshes.
-  * **[Armature Proxy Generator](Tools-Armature-Proxy-Generator)** — generate a high-performance proxy for animation.
-  * **[Data Removal](Tools-Data-Removal)** — remove unused data blocks to boost performance.
+* **[Tools Overview](Tools)**: extra scene-cleaning utilities.
+  * **[Scene Complexity Analyzer](Tools-Complexity-Analyzer)**: color the scene as a heatmap to spot the heaviest meshes.
+  * **[Armature Proxy Generator](Tools-Armature-Proxy-Generator)**: generate a high-performance proxy for animation.
+  * **[Data Removal](Tools-Data-Removal)**: remove unused data blocks to boost performance.
 
 ### Configuration
-* **[Settings](Settings)** — add-on preferences (Advanced and Debug options).
+* **[Settings](Settings)**: add-on preferences (Advanced and Debug options).
 
