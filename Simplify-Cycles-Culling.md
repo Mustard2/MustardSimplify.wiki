@@ -10,6 +10,9 @@ In the images above, the grey rectangle is the camera frame. Three objects are i
 
 <img width="900" height="502" alt="Cycles Culling on — the object outside the camera view is no longer rendered" src="https://github.com/user-attachments/assets/02de5956-3a53-4d22-87d3-95e2a7a4e09a" />
 
+> [!WARNING]
+> Depending on the settings, this feature might disable some important parts of the render, e.g. shadows caster by far away or off-camera Objects, or reflections. Before using this feature in production, perform some test renderings.
+
 ## How it works
 
 When active, Mustard Simplify enables Cycles' **Camera Culling** option (normally set per-object, in Object Properties > Cycles Settings > Culling) on every object in the scene (except the ones flagged in Exceptions), instead of you having to turn it on manually one object at a time.
