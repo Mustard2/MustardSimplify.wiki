@@ -1,6 +1,5 @@
-# Exceptions
 
-![Exceptions panel](https://github.com/user-attachments/assets/26cdff86-9ff4-4e56-9a4c-0b8ef4c6ccc7)
+<img width="233" height="258" alt="" src="https://github.com/user-attachments/assets/47a4b007-8e8c-452b-9259-368ad9cd04dc" />
 
 In some cases, you do not want to simplify every object in the scene. With **Exceptions** you can remove some objects from the simplification process.
 
