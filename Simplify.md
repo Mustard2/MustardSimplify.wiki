@@ -14,8 +14,9 @@ In the Options, you can:
 
 Additional options are available for Modifiers and Shape Keys:
 
-* **[Modifiers](Simplify-Modifiers)** — select which modifier types are simplified.
-* **[Shape Keys](Simplify-Shape-Keys)** — control how driven and non-driven shape keys are handled.
+* **[Cycles Culling](Simplify-Cycles-Culling)**: disable/enable culling settings on Objects.
+* **[Modifiers](Simplify-Modifiers)**: select which modifier types are simplified.
+* **[Shape Keys](Simplify-Shape-Keys)**: control how driven and non-driven shape keys are handled.
 
 > [!TIP]
 > If some objects should never be simplified, add them to the [Exceptions](Exceptions) instead of disabling features globally.
