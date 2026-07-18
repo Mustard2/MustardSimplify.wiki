@@ -1,5 +1,8 @@
 Cycles Culling uses Cycles' built-in per-object culling to skip objects that fall completely outside the camera view, so they are not evaluated when rendering.
 
+> [!TIP]
+> This is most useful in large scenes with a lot of background objects outside the camera framing. Culling them keeps Cycles from evaluating geometry that will never appear in the render.
+
 In the images above, the grey rectangle is the camera frame. Three objects are in the scene, but only two of them are inside it:
 
 * **Off** (first image): all three objects are rendered, including the one entirely outside the camera view.
@@ -15,10 +18,8 @@ In the images above, the grey rectangle is the camera frame. Three objects are i
 
 ## How it works
 
-When active, Mustard Simplify enables Cycles' **Camera Culling** option (normally set per-object, in Object Properties > Cycles Settings > Culling) on every object in the scene (except the ones flagged in Exceptions), instead of you having to turn it on manually one object at a time.
+When active, Mustard Simplify enables Cycles' **Camera Culling** option (normally set per-object, in Object Properties > Cycles Settings > Culling) on every Object in the scene (except the ones flagged in Exceptions), instead of having to turn it on manually one object at a time.
 
 > [!NOTE]
 > Cycles Culling only affects the Cycles render engine. It has no effect on Eevee.
 
-> [!TIP]
-> This is most useful in large scenes with a lot of set dressing or background objects outside the camera framing — culling them keeps Cycles from evaluating geometry that will never appear in the render.
