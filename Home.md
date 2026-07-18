@@ -7,7 +7,7 @@ Mustard Simplify temporarily disables scene and object features that are usually
 > [!NOTE]
 > **Requirement:** Blender 4.3 or above
 
-**Guide for version:** 2026.2.x
+**Guide for version:** 2026.3.x
 
 ## Documentation
 
