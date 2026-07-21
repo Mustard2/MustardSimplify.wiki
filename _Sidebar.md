@@ -20,6 +20,3 @@
 
 ## Configuration
 * [Settings](Settings)
-
----
-[Extensions page](https://extensions.blender.org/add-ons/mustardsimplify/) · [Releases](https://github.com/Mustard2/MustardSimplify/releases)
