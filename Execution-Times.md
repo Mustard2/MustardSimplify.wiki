@@ -1,5 +1,3 @@
-# Execution Times
-
 <img width="276" height="189" alt="Execution Times panel" src="https://github.com/user-attachments/assets/db5567d0-b1dd-47cf-a0fc-9e8217e83866" />
 
 In this section, an estimate of the time needed to evaluate the enabled modifiers is provided.
