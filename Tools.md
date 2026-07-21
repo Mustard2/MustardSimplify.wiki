@@ -1,5 +1,3 @@
-# Tools
-
 Some additional tools to clean the scene are available.
 
 > [!CAUTION]
